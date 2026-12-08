@@ -46,5 +46,4 @@ docs/wiring.md         pinout and sensor settings
 ## Libraries (Arduino)
 `Adafruit ADS1X15`, `U8g2`.
 
-## License
-MIT
+
